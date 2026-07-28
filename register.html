@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - BeautyGirl</title>
+
+    <style>
+
+        body {
+            background-color: #ffe4e1;
+            text-align: center;
+            font-family: Georgia, serif;
+        }
+
+        header h1 {
+            font-size: 48px;
+            color: #8b005d;
+            letter-spacing: 3px;
+            margin: 20px 0;
+        }
+
+        nav {
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: #8b005d;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 22px;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: #e75480;
+        }
+
+        .page-title {
+            background-color: #ee82af;
+            color: white;
+            padding: 15px;
+            font-size: 38px;
+        }
+
+        form {
+            background: white;
+            display: inline-block;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px gray;
+            margin-top: 20px;
+        }
+
+        label {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        input,
+        select {
+            width: 250px;
+            padding: 10px;
+            border: 2px solid #ee82af;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #ee82af;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        button:hover {
+            background-color: #d86a98;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>𝐵𝑒𝑎𝑢𝑡𝑦𝐺𝑖𝑟𝑙 🍁</h1>
+</header>
+
+<nav>
+    <a href="home.html">Home</a> |
+    <a href="login.html">Login</a> |
+    <a href="register.html">Register</a>
+</nav>
+
+<hr>
+
+<h1 class="page-title">Register</h1>
+
+<form>
+
+    <label>Full Name</label><br><br>
+
+    <input type="text"
+           placeholder="Enter Full Name"
+           required>
+
+    <br><br>
+
+    <label>Email</label><br><br>
+
+    <input type="email"
+           placeholder="Enter Email"
+           required>
+
+    <br><br>
+
+    <label>Phone Number</label><br><br>
+
+    <input type="tel"
+           placeholder="Enter Mobile Number"
+           required>
+
+    <br><br>
+
+    <label>Area</label><br><br>
+
+    <input type="text"
+           placeholder="Enter Your Area"
+           required>
+
+    <br><br>
+
+    <label>Password</label><br><br>
+
+    <input type="password"
+           placeholder="Enter Password"
+           required>
+
+    <br><br>
+
+    <label>Confirm Password</label><br><br>
+
+    <input type="password"
+           placeholder="Confirm Password"
+           required>
+
+    <br><br>
+
+    <label>Beauty Service</label><br><br>
+
+    <select required>
+
+        <option value="">Select Service</option>
+        <option>Skincare</option>
+        <option>Haircare</option>
+        <option>Makeup</option>
+        <option>Bridal Makeup</option>
+        <option>Facial</option>
+
+    </select>
+
+    <br><br>
+
+    <input type="checkbox" required>
+    I accept the Terms & Conditions
+
+    <br><br>
+
+    <button type="submit">Register</button>
+
+    <button type="reset">Reset</button>
+
+    <button type="button"
+            onclick="window.location.href='login.html'">
+        Back
+    </button>
+
+</form>
+
+</body>
+</html>
